@@ -1,0 +1,58 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 14
+VisualStudioVersion = 14.0.25420.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "mvcam", "mvcam\mvcam.vcxproj", "{E96E437C-5A97-4349-AA67-2622038BDAF2}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "are", "are\are.vcxproj", "{47CEB69C-03B9-4864-9398-B0BBF21F53DD}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "modelroom", "modelroom\modelroom.vcxproj", "{F908392B-F96A-4853-923F-E4279558D1F6}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "model1", "model1\model1.vcxproj", "{277643AC-046B-4651-825A-9F80CAE970B9}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "modelbox", "modelbox\modelbox.vcxproj", "{50423E5D-280F-4678-AEF7-7DA8D5162CBA}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "modelbookcase", "modelbookcase\modelbookcase.vcxproj", "{5A055D19-765F-4A63-BF10-D9D979CF094A}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "modelchessboard", "modelchessboard\modelchessboard.vcxproj", "{8FA9805B-C2E1-4B66-843E-9BCD00A8F202}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E96E437C-5A97-4349-AA67-2622038BDAF2}.Debug|Win32.ActiveCfg = Debug|Win32
+		{E96E437C-5A97-4349-AA67-2622038BDAF2}.Debug|Win32.Build.0 = Debug|Win32
+		{E96E437C-5A97-4349-AA67-2622038BDAF2}.Release|Win32.ActiveCfg = Release|Win32
+		{E96E437C-5A97-4349-AA67-2622038BDAF2}.Release|Win32.Build.0 = Release|Win32
+		{47CEB69C-03B9-4864-9398-B0BBF21F53DD}.Debug|Win32.ActiveCfg = Debug|Win32
+		{47CEB69C-03B9-4864-9398-B0BBF21F53DD}.Debug|Win32.Build.0 = Debug|Win32
+		{47CEB69C-03B9-4864-9398-B0BBF21F53DD}.Release|Win32.ActiveCfg = Release|Win32
+		{47CEB69C-03B9-4864-9398-B0BBF21F53DD}.Release|Win32.Build.0 = Release|Win32
+		{F908392B-F96A-4853-923F-E4279558D1F6}.Debug|Win32.ActiveCfg = Debug|Win32
+		{F908392B-F96A-4853-923F-E4279558D1F6}.Debug|Win32.Build.0 = Debug|Win32
+		{F908392B-F96A-4853-923F-E4279558D1F6}.Release|Win32.ActiveCfg = Release|Win32
+		{F908392B-F96A-4853-923F-E4279558D1F6}.Release|Win32.Build.0 = Release|Win32
+		{277643AC-046B-4651-825A-9F80CAE970B9}.Debug|Win32.ActiveCfg = Debug|Win32
+		{277643AC-046B-4651-825A-9F80CAE970B9}.Debug|Win32.Build.0 = Debug|Win32
+		{277643AC-046B-4651-825A-9F80CAE970B9}.Release|Win32.ActiveCfg = Release|Win32
+		{277643AC-046B-4651-825A-9F80CAE970B9}.Release|Win32.Build.0 = Release|Win32
+		{50423E5D-280F-4678-AEF7-7DA8D5162CBA}.Debug|Win32.ActiveCfg = Debug|Win32
+		{50423E5D-280F-4678-AEF7-7DA8D5162CBA}.Debug|Win32.Build.0 = Debug|Win32
+		{50423E5D-280F-4678-AEF7-7DA8D5162CBA}.Release|Win32.ActiveCfg = Release|Win32
+		{50423E5D-280F-4678-AEF7-7DA8D5162CBA}.Release|Win32.Build.0 = Release|Win32
+		{5A055D19-765F-4A63-BF10-D9D979CF094A}.Debug|Win32.ActiveCfg = Debug|Win32
+		{5A055D19-765F-4A63-BF10-D9D979CF094A}.Debug|Win32.Build.0 = Debug|Win32
+		{5A055D19-765F-4A63-BF10-D9D979CF094A}.Release|Win32.ActiveCfg = Release|Win32
+		{5A055D19-765F-4A63-BF10-D9D979CF094A}.Release|Win32.Build.0 = Release|Win32
+		{8FA9805B-C2E1-4B66-843E-9BCD00A8F202}.Debug|Win32.ActiveCfg = Debug|Win32
+		{8FA9805B-C2E1-4B66-843E-9BCD00A8F202}.Debug|Win32.Build.0 = Debug|Win32
+		{8FA9805B-C2E1-4B66-843E-9BCD00A8F202}.Release|Win32.ActiveCfg = Release|Win32
+		{8FA9805B-C2E1-4B66-843E-9BCD00A8F202}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
